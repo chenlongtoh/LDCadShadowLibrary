@@ -4,6 +4,7 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2013-12-18 {Roland Melkert} Initial info for 4032a.dat
+0 !HISTORY 2026-12-07 {Nathan T} Edited connectivity for 4032a.dat
 
 0 //Antistuds
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 6 4] [pos=0 8 0] [grid=C 2 C 2 20 20]
@@ -14,3 +15,6 @@
 
 0 //barrel snap
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=S 16 4] [pos=0 8 0]
+
+0 // Stud grid center
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 8 4]
